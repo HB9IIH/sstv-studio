@@ -10,6 +10,8 @@
 
 **Easy-to-use SSTV software for Windows, multilingual.**
 
+**This program contains NO telemetry.**
+
 - Analog SSTV (Scottie, Martin, Robot, PD…) and digital HamDRM (EasyPal / QSSTV format)
 - Setup assistant: callsign, sound card with live level, radio chosen by model
 - Radio control through Hamlib (about 300 models), direct connection for FlexRadio, or VOX
@@ -23,6 +25,8 @@ So far it has been used on the air with a FlexRadio only; reports with other rad
 ## Français
 
 **Logiciel SSTV simple à utiliser pour Windows, multilingue.**
+
+**Ce programme ne contient AUCUNE télémétrie.**
 
 - SSTV analogique (Scottie, Martin, Robot, PD…) et numérique HamDRM (format EasyPal / QSSTV)
 - Assistant de configuration : indicatif, carte son avec niveau en direct, radio choisie par modèle
@@ -38,6 +42,8 @@ Jusqu'ici, il n'a servi sur l'air qu'avec un FlexRadio ; les retours avec d'autr
 
 **简单易用的 Windows SSTV 软件，支持多种语言。**
 
+**本程序不包含任何遥测功能。**
+
 - 模拟 SSTV（Scottie、Martin、Robot、PD 等）和数字 HamDRM（EasyPal / QSSTV 格式）
 - 设置向导：呼号、带实时电平的声卡、按型号选择电台
 - 通过 Hamlib 控制电台（约 300 种型号），FlexRadio 直接连接，或使用 VOX
@@ -51,6 +57,8 @@ Jusqu'ici, il n'a servi sur l'air qu'avec un FlexRadio ; les retours avec d'autr
 ## Español
 
 **Programa SSTV fácil de usar para Windows, multilingüe.**
+
+**Este programa NO contiene NINGUNA telemetría.**
 
 - SSTV analógica (Scottie, Martin, Robot, PD…) y digital HamDRM (formato EasyPal / QSSTV)
 - Asistente de configuración: indicativo, tarjeta de sonido con nivel en directo, radio elegida por modelo
@@ -66,6 +74,8 @@ Hasta ahora solo se ha usado en el aire con un FlexRadio; se agradecen comentari
 
 **Programa de SSTV fácil de usar para Windows, multilíngue.**
 
+**Este programa NÃO contém NENHUMA telemetria.**
+
 - SSTV analógica (Scottie, Martin, Robot, PD…) e digital HamDRM (formato EasyPal / QSSTV)
 - Assistente de configuração: indicativo, placa de som com nível ao vivo, rádio escolhido por modelo
 - Controle do rádio pelo Hamlib (cerca de 300 modelos), conexão direta para FlexRadio, ou VOX
@@ -80,6 +90,8 @@ Até agora só foi usado no ar com um FlexRadio; comentários com outros rádios
 
 **Perangkat lunak SSTV yang mudah digunakan untuk Windows, multibahasa.**
 
+**Program ini TIDAK mengandung telemetri APA PUN.**
+
 - SSTV analog (Scottie, Martin, Robot, PD…) dan HamDRM digital (format EasyPal / QSSTV)
 - Asisten penyiapan: callsign, kartu suara dengan level langsung, radio dipilih menurut model
 - Kendali radio lewat Hamlib (sekitar 300 model), koneksi langsung untuk FlexRadio, atau VOX
@@ -93,6 +105,8 @@ Sejauh ini baru dipakai mengudara dengan FlexRadio; laporan dengan radio lain sa
 ## 日本語
 
 **使いやすい Windows 用 SSTV ソフト、多言語対応。**
+
+**このプログラムにはテレメトリーは一切含まれていません。**
 
 - アナログ SSTV（Scottie、Martin、Robot、PD など）とデジタル HamDRM（EasyPal / QSSTV 形式）
 - 設定ガイド：コールサイン、レベル表示付きのサウンドカード選択、機種名で選ぶ無線機
