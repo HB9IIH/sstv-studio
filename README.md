@@ -114,4 +114,3 @@ SSTV Studio by HB9IIH, developed with Claude (Anthropic). Licensed under the [GN
 - SSTV timings, VIS codes and FSK format after the published MMSSTV source (Makoto Mori, JE3HHT, LGPL)
 - [Hamlib](https://github.com/Hamlib/Hamlib) 4.7.2, unmodified (LGPL / GPL), CoreJ2K, NAudio, System.IO.Ports: see [THIRD-PARTY.txt](THIRD-PARTY.txt)
 
-Source code (GPL v3): free on request, open an [issue](../../issues).
