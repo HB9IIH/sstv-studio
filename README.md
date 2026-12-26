@@ -22,6 +22,8 @@ Needs 64-bit Windows 10 or 11 and the [.NET 10 Desktop Runtime](https://dotnet.m
 The program is not signed, so Windows may show an "unknown publisher" warning.
 So far it has been used on the air with a FlexRadio only; reports with other radios are welcome.
 
+**Help:** [Set up your radio and PTT](docs/ptt.md#english)
+
 ## Français
 
 **Logiciel SSTV simple à utiliser pour Windows, multilingue.**
@@ -37,6 +39,8 @@ So far it has been used on the air with a FlexRadio only; reports with other rad
 Il faut Windows 10 ou 11 en 64 bits et le [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64) ; Windows le propose s'il manque.
 Le programme n'est pas signé : Windows peut afficher un avertissement « éditeur inconnu ».
 Jusqu'ici, il n'a servi sur l'air qu'avec un FlexRadio ; les retours avec d'autres radios sont bienvenus.
+
+**Aide :** [Régler la radio et le PTT](docs/ptt.md#français)
 
 ## Deutsch
 
@@ -54,6 +58,8 @@ Benötigt werden Windows 10 oder 11 (64 Bit) und die [.NET 10 Desktop Runtime](h
 Das Programm ist nicht signiert, Windows zeigt daher eventuell die Warnung „Unbekannter Herausgeber“ an.
 Bisher wurde es auf dem Band nur mit einem FlexRadio eingesetzt; Rückmeldungen zu anderen Funkgeräten sind willkommen.
 
+**Hilfe:** [Funkgerät und PTT einrichten](docs/ptt.md#deutsch)
+
 ## 中文
 
 **简单易用的 Windows SSTV 软件，支持多种语言。**
@@ -69,6 +75,8 @@ Bisher wurde es auf dem Band nur mit einem FlexRadio eingesetzt; Rückmeldungen 
 需要 64 位 Windows 10 或 11，以及 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0)（x64）；如未安装，Windows 会提示下载。
 本程序没有数字签名，Windows 可能显示“未知发布者”警告。
 目前只在 FlexRadio 上实际通联使用过，欢迎反馈其他电台的使用情况。
+
+**帮助：** [设置电台和 PTT](docs/ptt.md#中文)
 
 ## Español
 
@@ -86,6 +94,8 @@ Requiere Windows 10 u 11 de 64 bits y [.NET 10 Desktop Runtime](https://dotnet.m
 El programa no está firmado: Windows puede mostrar un aviso de «editor desconocido».
 Hasta ahora solo se ha usado en el aire con un FlexRadio; se agradecen comentarios con otras radios.
 
+**Ayuda:** [Configurar la radio y el PTT](docs/ptt.md#español)
+
 ## Português
 
 **Programa de SSTV fácil de usar para Windows, multilíngue.**
@@ -101,6 +111,8 @@ Hasta ahora solo se ha usado en el aire con un FlexRadio; se agradecen comentari
 Requer Windows 10 ou 11 de 64 bits e o [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64); o Windows o oferece se faltar.
 O programa não é assinado: o Windows pode mostrar um aviso de "editor desconhecido".
 Até agora só foi usado no ar com um FlexRadio; comentários com outros rádios são bem-vindos.
+
+**Ajuda:** [Configurar o rádio e o PTT](docs/ptt.md#português)
 
 ## Bahasa Indonesia
 
@@ -118,6 +130,8 @@ Memerlukan Windows 10 atau 11 64-bit dan [.NET 10 Desktop Runtime](https://dotne
 Program ini tidak ditandatangani, sehingga Windows mungkin menampilkan peringatan "penerbit tidak dikenal".
 Sejauh ini baru dipakai mengudara dengan FlexRadio; laporan dengan radio lain sangat diharapkan.
 
+**Bantuan:** [Mengatur radio dan PTT](docs/ptt.md#bahasa-indonesia)
+
 ## 日本語
 
 **使いやすい Windows 用 SSTV ソフト、多言語対応。**
@@ -133,6 +147,8 @@ Sejauh ini baru dipakai mengudara dengan FlexRadio; laporan dengan radio lain sa
 64 ビット版の Windows 10 または 11 と [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0)（x64）が必要です。入っていない場合は Windows が案内します。
 署名のないプログラムのため、Windows が「不明な発行元」の警告を表示することがあります。
 実際の交信ではまだ FlexRadio でしか使われていません。ほかの無線機での報告を歓迎します。
+
+**ヘルプ：** [無線機と PTT の設定](docs/ptt.md#日本語)
 
 ---
 
