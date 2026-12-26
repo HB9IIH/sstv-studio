@@ -1,8 +1,8 @@
 # SSTV Studio
 
-**[⬇ Download / Télécharger / Herunterladen / 下载 / Descargar / Baixar / Unduh / ダウンロード](../../releases/latest)**
+**[⬇ Download / Télécharger / Herunterladen / 下载 / Descargar / Baixar / Pobierz / Unduh / ダウンロード](../../releases/latest)**
 
-[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
+[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
 
 ![SSTV Studio](docs/main.jpg)
 
@@ -114,6 +114,23 @@ Até agora só foi usado no ar com um FlexRadio; comentários com outros rádios
 
 **Ajuda:** [Configurar o rádio e o PTT](docs/ptt.md#português)
 
+## Polski
+
+**Łatwy w obsłudze, wielojęzyczny program SSTV dla systemu Windows.**
+
+**Ten program NIE zawiera ŻADNEJ telemetrii.**
+
+- Analogowe SSTV (Scottie, Martin, Robot, PD…) i cyfrowe HamDRM (format EasyPal / QSSTV)
+- Asystent konfiguracji: znak, karta dźwiękowa z podglądem poziomu na żywo, radio wybierane według modelu
+- Sterowanie radiem przez Hamlib (około 300 modeli), bezpośrednie połączenie z FlexRadio lub VOX
+- Dziennik łączności z eksportem ADIF i wysyłaniem do programu logującego
+
+**Instalacja:** pobierz `SstvStudio.zip`, rozpakuj cały folder i uruchom `SstvStudio.exe`.
+Wymagany jest 64-bitowy Windows 10 lub 11 oraz [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64); jeśli go brakuje, Windows zaproponuje instalację.
+Program nie jest podpisany cyfrowo, więc Windows może wyświetlić ostrzeżenie o nieznanym wydawcy.
+Dotychczas był używany na pasmach głównie z FlexRadio; opinie o pracy z innymi radiami są mile widziane.
+
+**Pomoc:** [Ustawianie radia i PTT](docs/ptt.md#polski)
 ## Bahasa Indonesia
 
 **Perangkat lunak SSTV yang mudah digunakan untuk Windows, multibahasa.**

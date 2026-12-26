@@ -1,6 +1,6 @@
 # SSTV Studio: radio, PTT
 
-[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
+[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
 
 ## English
 
@@ -169,6 +169,34 @@
 - **O rádio não passa para transmissão:** verifique se `Modo de teste` está desativado e se o botão vermelho mostra `TRANSMITIR`, e não `TESTAR`.
 - **O teste de conexão falha:** verifique a porta COM e a velocidade e feche qualquer outro programa que use a mesma porta.
 - **O rádio transmite, mas sem potência:** verifique a placa de som escolhida em `2. O som`, o `Nível de transmissão` nos ajustes e se o rádio usa o áudio de USB ou DATA.
+
+## Polski
+
+**Jak ustawić radio i PTT**
+
+1. Kliknij `Ustawienia`, a potem `Asystent` w prawym górnym rogu. Przy pierwszym uruchomieniu programu asystent otwiera się sam.
+2. W części `3. Radio` wpisz fragment nazwy swojego radia, na przykład 7300, i wybierz je z listy.
+3. Wybierz `Port COM` kabla USB lub CAT i taką samą wartość `Prędkość` jak w menu radia.
+4. `Włączanie nadawania` to PTT. Pozostaw `Przez połączenie (CAT)`. Jeśli twój interfejs włącza nadawanie przez RTS lub DTR, wybierz tę linię.
+5. Kliknij `Testuj połączenie`. Powinna pojawić się częstotliwość wyświetlana na radiu. Ten test nigdy nie włącza nadawania.
+6. Kliknij `Zapisz`, a potem wyłącz `Tryb testowy` u góry głównego okna. Dopóki jest włączony, nic nie jest wysyłane do radia.
+
+<img src="ptt-pl.png" width="480" alt="SSTV Studio">
+
+**Pierwszą transmisję wykonaj z małą mocą i sprawdź, czy radio wraca na odbiór.**
+
+**Przypadki szczególne**
+
+- **FlexRadio:** wybierz `FlexRadio, Kenwood (połączenie bezpośrednie)` i port CAT utworzony przez SmartSDR. PTT działa przez CAT, nie trzeba wybierać nic więcej.
+- **Interfejs tylko z RTS lub DTR, bez CAT:** zamiast nazwy radia wpisz RTS lub DTR, a potem wybierz port COM.
+- **Interfejs z dwoma portami COM, jeden dla radia, drugi dla PTT (na przykład microHAM):** wybierz swoje radio i jego port COM, potem linię RTS lub DTR w polu `Włączanie nadawania`, a drugi port w polu `Port PTT`.
+- **Brak kabla do PTT:** wybierz `Mojego radia nie ma na liście: VOX` i włącz VOX w radiu. Jeśli początek obrazu jest ucięty, zaznacz `Tony VOX przed obrazem` w ustawieniach.
+
+**Jeśli to nie działa**
+
+- **Radio nie przechodzi na nadawanie:** sprawdź, czy `Tryb testowy` jest wyłączony, a na czerwonym przycisku jest napis `NADAJ`, a nie `TESTUJ`.
+- **Test połączenia się nie udaje:** sprawdź port COM i prędkość oraz zamknij inne programy używające tego samego portu.
+- **Radio nadaje, ale bez mocy:** sprawdź kartę dźwiękową wybraną w części `2. Dźwięk`, `Poziom nadawania` w ustawieniach oraz czy radio pobiera dźwięk z wejścia USB lub DATA.
 
 ## Bahasa Indonesia
 
