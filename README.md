@@ -1,8 +1,8 @@
 # SSTV Studio
 
-**[⬇ Download / Télécharger / 下载 / Descargar / Baixar / Unduh / ダウンロード](../../releases/latest)**
+**[⬇ Download / Télécharger / Herunterladen / 下载 / Descargar / Baixar / Unduh / ダウンロード](../../releases/latest)**
 
-[English](#english) · [Français](#français) · [中文](#中文) · [Español](#español) · [Português](#português) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
+[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
 
 ![SSTV Studio](docs/main.jpg)
 
@@ -37,6 +37,22 @@ So far it has been used on the air with a FlexRadio only; reports with other rad
 Il faut Windows 10 ou 11 en 64 bits et le [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64) ; Windows le propose s'il manque.
 Le programme n'est pas signé : Windows peut afficher un avertissement « éditeur inconnu ».
 Jusqu'ici, il n'a servi sur l'air qu'avec un FlexRadio ; les retours avec d'autres radios sont bienvenus.
+
+## Deutsch
+
+**Einfach zu bedienende SSTV-Software für Windows, mehrsprachig.**
+
+**Dieses Programm enthält KEINERLEI Telemetrie.**
+
+- Analoges SSTV (Scottie, Martin, Robot, PD…) und digitales HamDRM (EasyPal- / QSSTV-Format)
+- Einrichtungsassistent: Rufzeichen, Soundkarte mit Live-Pegel, Funkgerät nach Modell wählbar
+- Steuerung des Funkgeräts über Hamlib (rund 300 Modelle), direkte Verbindung für FlexRadio oder VOX
+- Logbuch mit ADIF-Export und Übergabe an ein Logprogramm
+
+**Installation:** `SstvStudio.zip` herunterladen, den ganzen Ordner entpacken, `SstvStudio.exe` starten.
+Benötigt werden Windows 10 oder 11 (64 Bit) und die [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64); Windows bietet sie an, falls sie fehlt.
+Das Programm ist nicht signiert, Windows zeigt daher eventuell die Warnung „Unbekannter Herausgeber“ an.
+Bisher wurde es auf dem Band nur mit einem FlexRadio eingesetzt; Rückmeldungen zu anderen Funkgeräten sind willkommen.
 
 ## 中文
 
