@@ -21,6 +21,7 @@
 
 - **FlexRadio:** choose `FlexRadio, Kenwood (direct connection)` and the CAT port created by SmartSDR. PTT goes through CAT, there is nothing else to choose.
 - **Interface with RTS or DTR only, no CAT:** type RTS or DTR instead of the radio's name, then choose the COM port.
+- **Interface with two COM ports, one for the radio and one for the PTT (microHAM for example):** choose your radio and its COM port, then the RTS or DTR line in `Transmit switching`, and the second port in `PTT port`.
 - **No cable for PTT:** choose `My radio is not in the list: VOX` and turn on VOX on your radio. If the start of the picture is cut off, tick `VOX tones before the picture` in the settings.
 
 **If it does not work**
@@ -48,6 +49,7 @@
 
 - **FlexRadio :** choisis `FlexRadio, Kenwood (liaison directe)` et le port CAT créé par SmartSDR. Le PTT passe par le CAT, il n'y a rien d'autre à choisir.
 - **Interface RTS ou DTR seulement, sans CAT :** tape RTS ou DTR à la place du nom de la radio, puis choisis le port COM.
+- **Interface avec deux ports COM, un pour la radio et un pour le PTT (microHAM par exemple) :** choisis ta radio et son port COM, puis la ligne RTS ou DTR dans `Passage en émission`, et le deuxième port dans `Port du PTT`.
 - **Pas de câble pour le PTT :** choisis `Ma radio n'est pas dans la liste : VOX` et active le VOX de ta radio. Si le début de l'image est coupé, coche `Tonalités VOX avant l'image` dans les réglages.
 
 **Si ça ne marche pas**
@@ -75,6 +77,7 @@
 
 - **FlexRadio:** Wähle `FlexRadio, Kenwood (direkte Verbindung)` und den von SmartSDR angelegten CAT-Port. Die PTT läuft über CAT, mehr ist nicht einzustellen.
 - **Interface nur mit RTS oder DTR, ohne CAT:** Gib statt des Gerätenamens RTS oder DTR ein und wähle dann den COM-Port.
+- **Interface mit zwei COM-Ports, einer für das Funkgerät und einer für die PTT (zum Beispiel microHAM):** Wähle dein Funkgerät und seinen COM-Port, dann die RTS- oder DTR-Leitung unter `Sendeumschaltung` und den zweiten Port unter `PTT-Port`.
 - **Kein Kabel für die PTT:** Wähle `Mein Funkgerät steht nicht in der Liste: VOX` und schalte die VOX am Funkgerät ein. Wenn der Bildanfang fehlt, aktiviere `VOX-Töne vor dem Bild` in den Einstellungen.
 
 **Wenn es nicht funktioniert**
@@ -102,6 +105,7 @@
 
 - **FlexRadio：** 选择 `FlexRadio、Kenwood（直接连接）` 和 SmartSDR 创建的 CAT 端口。PTT 通过 CAT 控制，无需其他设置。
 - **接口只有 RTS 或 DTR，没有 CAT：** 在电台名称处输入 RTS 或 DTR，然后选择 COM 端口。
+- **接口有两个 COM 端口，一个用于电台，一个用于 PTT（例如 microHAM）：** 选择您的电台及其 COM 端口，然后在 `发射控制` 中选择 RTS 或 DTR 线，并在 `PTT 端口` 中选择第二个端口。
 - **没有 PTT 连接线：** 选择 `列表中没有我的电台：VOX`，并打开电台的 VOX。如果图片开头被截掉，请在设置中勾选 `在图片前发送 VOX 单音`。
 
 **如果无法正常工作**
@@ -129,6 +133,7 @@
 
 - **FlexRadio:** elige `FlexRadio, Kenwood (conexión directa)` y el puerto CAT creado por SmartSDR. El PTT va por CAT, no hay nada más que elegir.
 - **Interfaz solo con RTS o DTR, sin CAT:** escribe RTS o DTR en lugar del nombre de la radio y elige el puerto COM.
+- **Interfaz con dos puertos COM, uno para la radio y otro para el PTT (por ejemplo microHAM):** elige tu radio y su puerto COM, después la línea RTS o DTR en `Paso a transmisión` y el segundo puerto en `Puerto del PTT`.
 - **Sin cable para el PTT:** elige `Mi radio no está en la lista: VOX` y activa el VOX de tu radio. Si se corta el principio de la imagen, marca `Tonos VOX antes de la imagen` en los ajustes.
 
 **Si no funciona**
@@ -156,6 +161,7 @@
 
 - **FlexRadio:** escolha `FlexRadio, Kenwood (conexão direta)` e a porta CAT criada pelo SmartSDR. O PTT vai pelo CAT, não há mais nada a escolher.
 - **Interface só com RTS ou DTR, sem CAT:** digite RTS ou DTR no lugar do nome do rádio e escolha a porta COM.
+- **Interface com duas portas COM, uma para o rádio e outra para o PTT (microHAM, por exemplo):** escolha o seu rádio e a porta COM dele, depois a linha RTS ou DTR em `Passagem a transmissão` e a segunda porta em `Porta do PTT`.
 - **Sem cabo para o PTT:** escolha `Meu rádio não está na lista: VOX` e ative o VOX do rádio. Se o início da imagem for cortado, marque `Tons VOX antes da imagem` nos ajustes.
 
 **Se não funcionar**
@@ -183,6 +189,7 @@
 
 - **FlexRadio:** pilih `FlexRadio, Kenwood (koneksi langsung)` dan port CAT yang dibuat oleh SmartSDR. PTT lewat CAT, tidak ada lagi yang perlu dipilih.
 - **Antarmuka hanya dengan RTS atau DTR, tanpa CAT:** ketik RTS atau DTR sebagai pengganti nama radio, lalu pilih port COM.
+- **Antarmuka dengan dua port COM, satu untuk radio dan satu untuk PTT (misalnya microHAM):** pilih radio Anda dan port COM-nya, lalu jalur RTS atau DTR di `Pengalihan pancar`, dan port kedua di `Port PTT`.
 - **Tanpa kabel untuk PTT:** pilih `Radio saya tidak ada di daftar: VOX` dan aktifkan VOX di radio Anda. Jika awal gambar terpotong, centang `Nada VOX sebelum gambar` di setelan.
 
 **Jika tidak berfungsi**
@@ -210,6 +217,7 @@
 
 - **FlexRadio：** `FlexRadio、Kenwood（直接接続）` と、SmartSDR が作成した CAT ポートを選びます。PTT は CAT 経由なので、ほかの設定は不要です。
 - **CAT がなく RTS または DTR だけのインターフェース：** 無線機名の代わりに RTS または DTR と入力し、COM ポートを選びます。
+- **無線機用と PTT 用の 2 つの COM ポートがあるインターフェース（microHAM など）：** 無線機とその COM ポートを選び、`送信切り替え` で RTS または DTR の信号線を、`PTT ポート` で 2 つ目のポートを選びます。
 - **PTT 用のケーブルがない場合：** `リストにない無線機：VOX` を選び、無線機の VOX をオンにします。画像の先頭が欠ける場合は、設定で `画像の前に VOX トーンを送る` にチェックを入れます。
 
 **うまくいかないとき**
