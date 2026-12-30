@@ -1,8 +1,8 @@
 # SSTV Studio
 
-**[⬇ Download / Télécharger / Herunterladen / 下载 / Descargar / Baixar / Pobierz / Unduh / ダウンロード](../../releases/latest)**
+**[⬇ Download / Télécharger / Herunterladen / 下载 / Descargar / Baixar / Pobierz / Scarica / Unduh / ダウンロード](../../releases/latest)**
 
-[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
+[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Italiano](#italiano) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
 
 ![SSTV Studio](docs/main.jpg)
 
@@ -14,7 +14,7 @@
 
 - Analog SSTV (Scottie, Martin, Robot, PD…) and digital HamDRM (EasyPal / QSSTV format)
 - Setup assistant: callsign, sound card with live level, radio chosen by model
-- Radio control through Hamlib (about 300 models), direct connection for FlexRadio, or VOX
+- Radio control through Hamlib (about 300 models) or OmniRig 1.x, direct connection for FlexRadio, or VOX
 - Log with ADIF export and sending to a logging program
 
 **Install:** download `SstvStudio.zip`, extract the whole folder, run `SstvStudio.exe`.
@@ -32,7 +32,7 @@ So far it has been used on the air with a FlexRadio only; reports with other rad
 
 - SSTV analogique (Scottie, Martin, Robot, PD…) et numérique HamDRM (format EasyPal / QSSTV)
 - Assistant de configuration : indicatif, carte son avec niveau en direct, radio choisie par modèle
-- Pilotage de la radio par Hamlib (environ 300 modèles), liaison directe pour FlexRadio, ou VOX
+- Pilotage de la radio par Hamlib (environ 300 modèles) ou OmniRig 1.x, liaison directe pour FlexRadio, ou VOX
 - Journal avec export ADIF et envoi vers un logiciel de log
 
 **Installation :** télécharge `SstvStudio.zip`, extrais tout le dossier, lance `SstvStudio.exe`.
@@ -50,7 +50,7 @@ Jusqu'ici, il n'a servi sur l'air qu'avec un FlexRadio ; les retours avec d'autr
 
 - Analoges SSTV (Scottie, Martin, Robot, PD…) und digitales HamDRM (EasyPal- / QSSTV-Format)
 - Einrichtungsassistent: Rufzeichen, Soundkarte mit Live-Pegel, Funkgerät nach Modell wählbar
-- Steuerung des Funkgeräts über Hamlib (rund 300 Modelle), direkte Verbindung für FlexRadio oder VOX
+- Steuerung des Funkgeräts über Hamlib (rund 300 Modelle) oder OmniRig 1.x, direkte Verbindung für FlexRadio oder VOX
 - Logbuch mit ADIF-Export und Übergabe an ein Logprogramm
 
 **Installation:** `SstvStudio.zip` herunterladen, den ganzen Ordner entpacken, `SstvStudio.exe` starten.
@@ -68,7 +68,7 @@ Bisher wurde es auf dem Band nur mit einem FlexRadio eingesetzt; Rückmeldungen 
 
 - 模拟 SSTV（Scottie、Martin、Robot、PD 等）和数字 HamDRM（EasyPal / QSSTV 格式）
 - 设置向导：呼号、带实时电平的声卡、按型号选择电台
-- 通过 Hamlib 控制电台（约 300 种型号），FlexRadio 直接连接，或使用 VOX
+- 通过 Hamlib（约 300 种型号）或 OmniRig 1.x 控制电台，FlexRadio 直接连接，或使用 VOX
 - 通联日志，可导出 ADIF 并发送到日志软件
 
 **安装：** 下载 `SstvStudio.zip`，解压整个文件夹，运行 `SstvStudio.exe`。
@@ -86,7 +86,7 @@ Bisher wurde es auf dem Band nur mit einem FlexRadio eingesetzt; Rückmeldungen 
 
 - SSTV analógica (Scottie, Martin, Robot, PD…) y digital HamDRM (formato EasyPal / QSSTV)
 - Asistente de configuración: indicativo, tarjeta de sonido con nivel en directo, radio elegida por modelo
-- Control de la radio con Hamlib (unos 300 modelos), conexión directa para FlexRadio, o VOX
+- Control de la radio con Hamlib (unos 300 modelos) u OmniRig 1.x, conexión directa para FlexRadio, o VOX
 - Registro con exportación ADIF y envío a un programa de log
 
 **Instalación:** descarga `SstvStudio.zip`, extrae toda la carpeta y ejecuta `SstvStudio.exe`.
@@ -104,7 +104,7 @@ Hasta ahora solo se ha usado en el aire con un FlexRadio; se agradecen comentari
 
 - SSTV analógica (Scottie, Martin, Robot, PD…) e digital HamDRM (formato EasyPal / QSSTV)
 - Assistente de configuração: indicativo, placa de som com nível ao vivo, rádio escolhido por modelo
-- Controle do rádio pelo Hamlib (cerca de 300 modelos), conexão direta para FlexRadio, ou VOX
+- Controle do rádio pelo Hamlib (cerca de 300 modelos) ou OmniRig 1.x, conexão direta para FlexRadio, ou VOX
 - Registro de contatos com exportação ADIF e envio para um programa de log
 
 **Instalação:** baixe `SstvStudio.zip`, extraia a pasta inteira e execute `SstvStudio.exe`.
@@ -122,7 +122,7 @@ Até agora só foi usado no ar com um FlexRadio; comentários com outros rádios
 
 - Analogowe SSTV (Scottie, Martin, Robot, PD…) i cyfrowe HamDRM (format EasyPal / QSSTV)
 - Asystent konfiguracji: znak, karta dźwiękowa z podglądem poziomu na żywo, radio wybierane według modelu
-- Sterowanie radiem przez Hamlib (około 300 modeli), bezpośrednie połączenie z FlexRadio lub VOX
+- Sterowanie radiem przez Hamlib (około 300 modeli) lub OmniRig 1.x, bezpośrednie połączenie z FlexRadio lub VOX
 - Dziennik łączności z eksportem ADIF i wysyłaniem do programu logującego
 
 **Instalacja:** pobierz `SstvStudio.zip`, rozpakuj cały folder i uruchom `SstvStudio.exe`.
@@ -131,6 +131,25 @@ Program nie jest podpisany cyfrowo, więc Windows może wyświetlić ostrzeżeni
 Dotychczas był używany na pasmach głównie z FlexRadio; opinie o pracy z innymi radiami są mile widziane.
 
 **Pomoc:** [Ustawianie radia i PTT](docs/ptt.md#polski)
+
+## Italiano
+
+**Programma SSTV facile da usare per Windows, multilingue.**
+
+**Questo programma NON contiene ALCUNA telemetria.**
+
+- SSTV analogica (Scottie, Martin, Robot, PD…) e digitale HamDRM (formato EasyPal / QSSTV)
+- Assistente di configurazione: nominativo, scheda audio con livello in tempo reale, radio scelta per modello
+- Controllo della radio con Hamlib (circa 300 modelli) o OmniRig 1.x, collegamento diretto per FlexRadio, oppure VOX
+- Log con esportazione ADIF e invio a un programma di log
+
+**Installazione:** scarica `SstvStudio.zip`, estrai tutta la cartella e avvia `SstvStudio.exe`.
+Serve Windows 10 o 11 a 64 bit e il [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64); se manca, Windows lo propone.
+Il programma non è firmato: Windows può mostrare un avviso di «autore sconosciuto».
+Finora è stato usato in aria soprattutto con un FlexRadio; i commenti con altre radio sono benvenuti.
+
+**Aiuto:** [Configurare la radio e il PTT](docs/ptt.md#italiano)
+
 ## Bahasa Indonesia
 
 **Perangkat lunak SSTV yang mudah digunakan untuk Windows, multibahasa.**
@@ -139,7 +158,7 @@ Dotychczas był używany na pasmach głównie z FlexRadio; opinie o pracy z inny
 
 - SSTV analog (Scottie, Martin, Robot, PD…) dan HamDRM digital (format EasyPal / QSSTV)
 - Asisten penyiapan: callsign, kartu suara dengan level langsung, radio dipilih menurut model
-- Kendali radio lewat Hamlib (sekitar 300 model), koneksi langsung untuk FlexRadio, atau VOX
+- Kendali radio lewat Hamlib (sekitar 300 model) atau OmniRig 1.x, koneksi langsung untuk FlexRadio, atau VOX
 - Log dengan ekspor ADIF dan pengiriman ke program log
 
 **Pemasangan:** unduh `SstvStudio.zip`, ekstrak seluruh folder, jalankan `SstvStudio.exe`.
@@ -157,7 +176,7 @@ Sejauh ini baru dipakai mengudara dengan FlexRadio; laporan dengan radio lain sa
 
 - アナログ SSTV（Scottie、Martin、Robot、PD など）とデジタル HamDRM（EasyPal / QSSTV 形式）
 - 設定ガイド：コールサイン、レベル表示付きのサウンドカード選択、機種名で選ぶ無線機
-- Hamlib による無線機制御（約 300 機種）、FlexRadio との直接接続、または VOX
+- Hamlib（約 300 機種）または OmniRig 1.x による無線機制御、FlexRadio との直接接続、または VOX
 - ADIF 書き出しとログソフトへの送信ができる交信ログ
 
 **インストール：** `SstvStudio.zip` をダウンロードし、フォルダー全体を展開して `SstvStudio.exe` を実行します。

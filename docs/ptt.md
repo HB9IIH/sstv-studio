@@ -1,6 +1,6 @@
 # SSTV Studio: radio, PTT
 
-[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
+[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Italiano](#italiano) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
 
 ## English
 
@@ -20,6 +20,7 @@
 **Special cases**
 
 - **FlexRadio:** choose `FlexRadio, Kenwood (direct connection)` and the CAT port created by SmartSDR. PTT goes through CAT, there is nothing else to choose.
+- **OmniRig (radio shared with other programs, Log4OM for example):** type omni instead of the radio's name, then choose OmniRig · Rig 1 or Rig 2. The COM port is set in OmniRig itself. Version 1.19 or 1.20 is needed; version 2 does not work.
 - **Interface with RTS or DTR only, no CAT:** type RTS or DTR instead of the radio's name, then choose the COM port.
 - **Interface with two COM ports, one for the radio and one for the PTT (microHAM for example):** choose your radio and its COM port, then the RTS or DTR line in `Transmit switching`, and the second port in `PTT port`.
 - **No cable for PTT:** choose `My radio is not in the list: VOX` and turn on VOX on your radio. If the start of the picture is cut off, tick `VOX tones before the picture` in the settings.
@@ -48,6 +49,7 @@
 **Cas particuliers**
 
 - **FlexRadio :** choisis `FlexRadio, Kenwood (liaison directe)` et le port CAT créé par SmartSDR. Le PTT passe par le CAT, il n'y a rien d'autre à choisir.
+- **OmniRig (radio partagée avec d'autres programmes, Log4OM par exemple) :** tape omni à la place du nom de la radio, puis choisis OmniRig · Rig 1 ou Rig 2. Le port COM se règle dans OmniRig. Il faut la version 1.19 ou 1.20 ; la version 2 ne fonctionne pas.
 - **Interface RTS ou DTR seulement, sans CAT :** tape RTS ou DTR à la place du nom de la radio, puis choisis le port COM.
 - **Interface avec deux ports COM, un pour la radio et un pour le PTT (microHAM par exemple) :** choisis ta radio et son port COM, puis la ligne RTS ou DTR dans `Passage en émission`, et le deuxième port dans `Port du PTT`.
 - **Pas de câble pour le PTT :** choisis `Ma radio n'est pas dans la liste : VOX` et active le VOX de ta radio. Si le début de l'image est coupé, coche `Tonalités VOX avant l'image` dans les réglages.
@@ -76,6 +78,7 @@
 **Sonderfälle**
 
 - **FlexRadio:** Wähle `FlexRadio, Kenwood (direkte Verbindung)` und den von SmartSDR angelegten CAT-Port. Die PTT läuft über CAT, mehr ist nicht einzustellen.
+- **OmniRig (Funkgerät gemeinsam mit anderen Programmen, zum Beispiel Log4OM):** Gib statt des Gerätenamens omni ein und wähle dann OmniRig · Rig 1 oder Rig 2. Der COM-Port wird in OmniRig selbst eingestellt. Nötig ist Version 1.19 oder 1.20; Version 2 funktioniert nicht.
 - **Interface nur mit RTS oder DTR, ohne CAT:** Gib statt des Gerätenamens RTS oder DTR ein und wähle dann den COM-Port.
 - **Interface mit zwei COM-Ports, einer für das Funkgerät und einer für die PTT (zum Beispiel microHAM):** Wähle dein Funkgerät und seinen COM-Port, dann die RTS- oder DTR-Leitung unter `Sendeumschaltung` und den zweiten Port unter `PTT-Port`.
 - **Kein Kabel für die PTT:** Wähle `Mein Funkgerät steht nicht in der Liste: VOX` und schalte die VOX am Funkgerät ein. Wenn der Bildanfang fehlt, aktiviere `VOX-Töne vor dem Bild` in den Einstellungen.
@@ -104,6 +107,7 @@
 **特殊情况**
 
 - **FlexRadio：** 选择 `FlexRadio、Kenwood（直接连接）` 和 SmartSDR 创建的 CAT 端口。PTT 通过 CAT 控制，无需其他设置。
+- **OmniRig（与其他程序共用电台，例如 Log4OM）：** 在电台名称处输入 omni，然后选择 OmniRig · Rig 1 或 Rig 2。COM 端口在 OmniRig 中设置。需要 1.19 或 1.20 版本；2 版无法使用。
 - **接口只有 RTS 或 DTR，没有 CAT：** 在电台名称处输入 RTS 或 DTR，然后选择 COM 端口。
 - **接口有两个 COM 端口，一个用于电台，一个用于 PTT（例如 microHAM）：** 选择您的电台及其 COM 端口，然后在 `发射控制` 中选择 RTS 或 DTR 线，并在 `PTT 端口` 中选择第二个端口。
 - **没有 PTT 连接线：** 选择 `列表中没有我的电台：VOX`，并打开电台的 VOX。如果图片开头被截掉，请在设置中勾选 `在图片前发送 VOX 单音`。
@@ -132,6 +136,7 @@
 **Casos particulares**
 
 - **FlexRadio:** elige `FlexRadio, Kenwood (conexión directa)` y el puerto CAT creado por SmartSDR. El PTT va por CAT, no hay nada más que elegir.
+- **OmniRig (radio compartida con otros programas, por ejemplo Log4OM):** escribe omni en lugar del nombre de la radio y elige OmniRig · Rig 1 o Rig 2. El puerto COM se configura en el propio OmniRig. Se necesita la versión 1.19 o 1.20; la versión 2 no funciona.
 - **Interfaz solo con RTS o DTR, sin CAT:** escribe RTS o DTR en lugar del nombre de la radio y elige el puerto COM.
 - **Interfaz con dos puertos COM, uno para la radio y otro para el PTT (por ejemplo microHAM):** elige tu radio y su puerto COM, después la línea RTS o DTR en `Paso a transmisión` y el segundo puerto en `Puerto del PTT`.
 - **Sin cable para el PTT:** elige `Mi radio no está en la lista: VOX` y activa el VOX de tu radio. Si se corta el principio de la imagen, marca `Tonos VOX antes de la imagen` en los ajustes.
@@ -160,6 +165,7 @@
 **Casos especiais**
 
 - **FlexRadio:** escolha `FlexRadio, Kenwood (conexão direta)` e a porta CAT criada pelo SmartSDR. O PTT vai pelo CAT, não há mais nada a escolher.
+- **OmniRig (rádio compartilhado com outros programas, Log4OM por exemplo):** digite omni no lugar do nome do rádio e escolha OmniRig · Rig 1 ou Rig 2. A porta COM é configurada no próprio OmniRig. É necessária a versão 1.19 ou 1.20; a versão 2 não funciona.
 - **Interface só com RTS ou DTR, sem CAT:** digite RTS ou DTR no lugar do nome do rádio e escolha a porta COM.
 - **Interface com duas portas COM, uma para o rádio e outra para o PTT (microHAM, por exemplo):** escolha o seu rádio e a porta COM dele, depois a linha RTS ou DTR em `Passagem a transmissão` e a segunda porta em `Porta do PTT`.
 - **Sem cabo para o PTT:** escolha `Meu rádio não está na lista: VOX` e ative o VOX do rádio. Se o início da imagem for cortado, marque `Tons VOX antes da imagem` nos ajustes.
@@ -188,6 +194,7 @@
 **Przypadki szczególne**
 
 - **FlexRadio:** wybierz `FlexRadio, Kenwood (połączenie bezpośrednie)` i port CAT utworzony przez SmartSDR. PTT działa przez CAT, nie trzeba wybierać nic więcej.
+- **OmniRig (radio współdzielone z innymi programami, na przykład Log4OM):** wpisz omni zamiast nazwy radia, a potem wybierz OmniRig · Rig 1 lub Rig 2. Port COM ustawia się w samym OmniRig. Potrzebna jest wersja 1.19 lub 1.20; wersja 2 nie działa.
 - **Interfejs tylko z RTS lub DTR, bez CAT:** zamiast nazwy radia wpisz RTS lub DTR, a potem wybierz port COM.
 - **Interfejs z dwoma portami COM, jeden dla radia, drugi dla PTT (na przykład microHAM):** wybierz swoje radio i jego port COM, potem linię RTS lub DTR w polu `Włączanie nadawania`, a drugi port w polu `Port PTT`.
 - **Brak kabla do PTT:** wybierz `Mojego radia nie ma na liście: VOX` i włącz VOX w radiu. Jeśli początek obrazu jest ucięty, zaznacz `Tony VOX przed obrazem` w ustawieniach.
@@ -197,6 +204,35 @@
 - **Radio nie przechodzi na nadawanie:** sprawdź, czy `Tryb testowy` jest wyłączony, a na czerwonym przycisku jest napis `NADAJ`, a nie `TESTUJ`.
 - **Test połączenia się nie udaje:** sprawdź port COM i prędkość oraz zamknij inne programy używające tego samego portu.
 - **Radio nadaje, ale bez mocy:** sprawdź kartę dźwiękową wybraną w części `2. Dźwięk`, `Poziom nadawania` w ustawieniach oraz czy radio pobiera dźwięk z wejścia USB lub DATA.
+
+## Italiano
+
+**Configurare la radio e il PTT**
+
+1. Fai clic su `Impostazioni`, poi su `Assistente` in alto a destra. L'assistente si apre anche da solo al primo avvio del programma.
+2. In `3. La radio`, scrivi una parte del nome della tua radio, per esempio 7300, e selezionala nell'elenco.
+3. Scegli la `Porta COM` del tuo cavo USB o CAT e la stessa `Velocità` impostata nel menu della radio.
+4. `Passaggio in trasmissione` è il PTT. Lascia `Tramite il collegamento (CAT)`. Se la tua interfaccia comanda la radio con RTS o DTR, scegli invece quella linea.
+5. Fai clic su `Prova il collegamento`. Deve apparire la frequenza mostrata sulla radio. Questa prova non trasmette mai.
+6. Fai clic su `Salva`, poi disattiva `Modo prova` in alto nella finestra principale. Finché è attivo, niente arriva alla radio.
+
+<img src="ptt-it.png" width="480" alt="SSTV Studio">
+
+**Fai la prima trasmissione a bassa potenza e controlla che la radio torni in ricezione.**
+
+**Casi particolari**
+
+- **FlexRadio:** scegli `FlexRadio, Kenwood (collegamento diretto)` e la porta CAT creata da SmartSDR. Il PTT passa dal CAT, non c'è altro da scegliere.
+- **OmniRig (radio condivisa con altri programmi, per esempio Log4OM):** scrivi omni al posto del nome della radio, poi scegli OmniRig · Rig 1 o Rig 2. La porta COM si imposta in OmniRig. Serve la versione 1.19 o 1.20; la versione 2 non funziona.
+- **Interfaccia solo con RTS o DTR, senza CAT:** scrivi RTS o DTR al posto del nome della radio, poi scegli la porta COM.
+- **Interfaccia con due porte COM, una per la radio e una per il PTT (per esempio microHAM):** scegli la tua radio e la sua porta COM, poi la linea RTS o DTR in `Passaggio in trasmissione` e la seconda porta in `Porta del PTT`.
+- **Nessun cavo per il PTT:** scegli `La mia radio non è nell'elenco: VOX` e attiva il VOX della radio. Se l'inizio dell'immagine viene tagliato, spunta `Toni VOX prima dell'immagine` nelle impostazioni.
+
+**Se non funziona**
+
+- **La radio non passa in trasmissione:** controlla che `Modo prova` sia disattivato e che il pulsante rosso mostri `TRASMETTI`, non `PROVA`.
+- **La prova di collegamento non riesce:** controlla la porta COM e la velocità, e chiudi ogni altro programma che usa la stessa porta.
+- **La radio trasmette, ma senza potenza:** controlla la scheda audio scelta in `2. L'audio`, il `Livello di trasmissione` nelle impostazioni, e che la radio prenda l'audio da USB o DATA.
 
 ## Bahasa Indonesia
 
@@ -216,6 +252,7 @@
 **Kasus khusus**
 
 - **FlexRadio:** pilih `FlexRadio, Kenwood (koneksi langsung)` dan port CAT yang dibuat oleh SmartSDR. PTT lewat CAT, tidak ada lagi yang perlu dipilih.
+- **OmniRig (radio dipakai bersama program lain, misalnya Log4OM):** ketik omni sebagai ganti nama radio, lalu pilih OmniRig · Rig 1 atau Rig 2. Port COM diatur di OmniRig sendiri. Diperlukan versi 1.19 atau 1.20; versi 2 tidak berfungsi.
 - **Antarmuka hanya dengan RTS atau DTR, tanpa CAT:** ketik RTS atau DTR sebagai pengganti nama radio, lalu pilih port COM.
 - **Antarmuka dengan dua port COM, satu untuk radio dan satu untuk PTT (misalnya microHAM):** pilih radio Anda dan port COM-nya, lalu jalur RTS atau DTR di `Pengalihan pancar`, dan port kedua di `Port PTT`.
 - **Tanpa kabel untuk PTT:** pilih `Radio saya tidak ada di daftar: VOX` dan aktifkan VOX di radio Anda. Jika awal gambar terpotong, centang `Nada VOX sebelum gambar` di setelan.
@@ -244,6 +281,7 @@
 **特別な場合**
 
 - **FlexRadio：** `FlexRadio、Kenwood（直接接続）` と、SmartSDR が作成した CAT ポートを選びます。PTT は CAT 経由なので、ほかの設定は不要です。
+- **OmniRig（Log4OM など、ほかのソフトと無線機を共有）：** 無線機名の代わりに omni と入力し、OmniRig · Rig 1 または Rig 2 を選びます。COM ポートは OmniRig 側で設定します。バージョン 1.19 または 1.20 が必要です。バージョン 2 では動作しません。
 - **CAT がなく RTS または DTR だけのインターフェース：** 無線機名の代わりに RTS または DTR と入力し、COM ポートを選びます。
 - **無線機用と PTT 用の 2 つの COM ポートがあるインターフェース（microHAM など）：** 無線機とその COM ポートを選び、`送信切り替え` で RTS または DTR の信号線を、`PTT ポート` で 2 つ目のポートを選びます。
 - **PTT 用のケーブルがない場合：** `リストにない無線機：VOX` を選び、無線機の VOX をオンにします。画像の先頭が欠ける場合は、設定で `画像の前に VOX トーンを送る` にチェックを入れます。
