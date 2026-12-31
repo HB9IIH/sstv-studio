@@ -1,6 +1,6 @@
 # SSTV Studio: radio, PTT
 
-[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Italiano](#italiano) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
+[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Italiano](#italiano) · [Bahasa Indonesia](#bahasa-indonesia) · [עברית](#עברית) · [日本語](#日本語)
 
 ## English
 
@@ -262,6 +262,39 @@
 - **Radio tidak memancar:** pastikan `Mode uji` mati dan tombol merah bertuliskan `PANCARKAN`, bukan `UJI`.
 - **Uji koneksi gagal:** periksa port COM dan kecepatannya, lalu tutup program lain yang memakai port yang sama.
 - **Radio memancar, tetapi tanpa daya:** periksa kartu suara yang dipilih di `2. Suara`, `Level pancar` di setelan, dan pastikan radio mengambil audio dari USB atau DATA.
+
+## עברית
+
+<div dir="rtl">
+
+**הגדרת מכשיר הקשר וה-PTT**
+
+1. יש ללחוץ על `הגדרות` ואז על `אשף` בפינה השמאלית העליונה. האשף נפתח גם מעצמו בהפעלה הראשונה של התוכנה.
+2. תחת `3. מכשיר הקשר` יש להקליד חלק משם המכשיר, למשל 7300, ולבחור אותו ברשימה.
+3. יש לבחור את `יציאת COM` של כבל ה-USB או ה-CAT, ואת אותה `מהירות` כמו בתפריט המכשיר.
+4. `מעבר לשידור` הוא ה-PTT. יש להשאיר `דרך החיבור (CAT)`. אם הממשק מפעיל את המכשיר דרך RTS או DTR, יש לבחור את הקו הזה.
+5. יש ללחוץ על `בדיקת החיבור`. אמור להופיע התדר המוצג במכשיר. בדיקה זו לעולם לא משדרת.
+6. יש ללחוץ על `שמירה` ואז לכבות את `מצב בדיקה` בחלק העליון של החלון הראשי. כל עוד הוא פעיל, שום דבר לא נשלח למכשיר.
+
+<img src="ptt-he.png" width="480" alt="SSTV Studio">
+
+**את השידור הראשון יש לבצע בהספק נמוך, ולוודא שהמכשיר חוזר לקליטה.**
+
+**מקרים מיוחדים**
+
+- **FlexRadio:** יש לבחור `FlexRadio, Kenwood (חיבור ישיר)` ואת יציאת ה-CAT שיצר SmartSDR. ה-PTT עובר דרך ה-CAT, ואין עוד מה לבחור.
+- **OmniRig (מכשיר משותף עם תוכנות אחרות, למשל Log4OM):** יש להקליד omni במקום שם המכשיר, ואז לבחור OmniRig · Rig 1 או Rig 2. יציאת ה-COM מוגדרת ב-OmniRig עצמו. נדרשת גרסה 1.19 או 1.20; גרסה 2 אינה עובדת.
+- **ממשק עם RTS או DTR בלבד, ללא CAT:** יש להקליד RTS או DTR במקום שם המכשיר, ואז לבחור את יציאת ה-COM.
+- **ממשק עם שתי יציאות COM, אחת למכשיר ואחת ל-PTT (למשל microHAM):** יש לבחור את המכשיר ואת יציאת ה-COM שלו, אחר כך את קו RTS או DTR תחת `מעבר לשידור`, ואת היציאה השנייה תחת `יציאת PTT`.
+- **ללא כבל ל-PTT:** יש לבחור `המכשיר שלי לא ברשימה: VOX` ולהפעיל VOX במכשיר. אם תחילת התמונה נחתכת, יש לסמן `צלילי VOX לפני התמונה` בהגדרות.
+
+**אם זה לא עובד**
+
+- **המכשיר לא עובר לשידור:** יש לבדוק ש`מצב בדיקה` כבוי ושהכפתור האדום מציג `שדר` ולא `בדוק`.
+- **בדיקת החיבור נכשלת:** יש לבדוק את יציאת ה-COM ואת המהירות, ולסגור כל תוכנה אחרת שמשתמשת באותה יציאה.
+- **המכשיר משדר, אך ללא הספק:** יש לבדוק את כרטיס הקול שנבחר תחת `2. האודיו`, את `עוצמת שידור` בהגדרות, ושהמכשיר מקבל את האודיו מ-USB או DATA.
+
+</div>
 
 ## 日本語
 

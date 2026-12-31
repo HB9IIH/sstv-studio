@@ -1,8 +1,8 @@
 # SSTV Studio
 
-**[⬇ Download / Télécharger / Herunterladen / 下载 / Descargar / Baixar / Pobierz / Scarica / Unduh / ダウンロード](../../releases/latest)**
+**[⬇ Download / Télécharger / Herunterladen / 下载 / Descargar / Baixar / Pobierz / Scarica / Unduh / הורדה / ダウンロード](../../releases/latest)**
 
-[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Italiano](#italiano) · [Bahasa Indonesia](#bahasa-indonesia) · [日本語](#日本語)
+[English](#english) · [Français](#français) · [Deutsch](#deutsch) · [中文](#中文) · [Español](#español) · [Português](#português) · [Polski](#polski) · [Italiano](#italiano) · [Bahasa Indonesia](#bahasa-indonesia) · [עברית](#עברית) · [日本語](#日本語)
 
 ![SSTV Studio](docs/main.jpg)
 
@@ -167,6 +167,28 @@ Program ini tidak ditandatangani, sehingga Windows mungkin menampilkan peringata
 Sejauh ini baru dipakai mengudara dengan FlexRadio; laporan dengan radio lain sangat diharapkan.
 
 **Bantuan:** [Mengatur radio dan PTT](docs/ptt.md#bahasa-indonesia)
+
+## עברית
+
+<div dir="rtl">
+
+**תוכנת SSTV קלה לשימוש עבור Windows, רב-לשונית.**
+
+**תוכנה זו אינה מכילה שום טלמטריה.**
+
+- SSTV אנלוגי (Scottie, Martin, Robot, PD…) ו-HamDRM דיגיטלי (פורמט EasyPal / QSSTV)
+- אשף הגדרה: אות קריאה, כרטיס קול עם תצוגת עוצמה חיה, בחירת מכשיר הקשר לפי דגם
+- שליטה במכשיר דרך Hamlib (כ-300 דגמים) או OmniRig 1.x, חיבור ישיר ל-FlexRadio, או VOX
+- יומן קשרים עם ייצוא ADIF ושליחה לתוכנת יומן
+
+**התקנה:** יש להוריד את `SstvStudio.zip`, לחלץ את כל התיקייה ולהפעיל את `SstvStudio.exe`.
+נדרשים Windows 10 או 11 בגרסת 64 סיביות ו-[.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64); אם הוא חסר, Windows יציע אותו.
+התוכנה אינה חתומה, ולכן Windows עשוי להציג אזהרת "מפרסם לא ידוע".
+עד כה נעשה בה שימוש באוויר בעיקר עם FlexRadio; נשמח לדיווחים על מכשירים אחרים.
+
+**עזרה:** [הגדרת מכשיר הקשר וה-PTT](docs/ptt.md#עברית)
+
+</div>
 
 ## 日本語
 
