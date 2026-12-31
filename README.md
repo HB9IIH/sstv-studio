@@ -176,7 +176,7 @@ Sejauh ini baru dipakai mengudara dengan FlexRadio; laporan dengan radio lain sa
 
 **תוכנה זו אינה מכילה שום טלמטריה.**
 
-- SSTV אנלוגי (Scottie, Martin, Robot, PD…) ו-HamDRM דיגיטלי (פורמט EasyPal / QSSTV)
+- שידור SSTV אנלוגי (Scottie, Martin, Robot, PD…) ו-HamDRM דיגיטלי (פורמט EasyPal / QSSTV)
 - אשף הגדרה: אות קריאה, כרטיס קול עם תצוגת עוצמה חיה, בחירת מכשיר הקשר לפי דגם
 - שליטה במכשיר דרך Hamlib (כ-300 דגמים) או OmniRig 1.x, חיבור ישיר ל-FlexRadio, או VOX
 - יומן קשרים עם ייצוא ADIF ושליחה לתוכנת יומן
